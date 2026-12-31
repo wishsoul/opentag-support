@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Privacy Policy / 隐私政策 / プライバシーポリシー
+    url: https://wishsoul.github.io/opentag-privacy/
+    about: Read how OpenTag handles bookmarks, local storage, and optional AI endpoints.
+  - name: Direct Email (Private Inquiries) / 私密邮件联系
+    url: mailto:bashneverdie@gmail.com
+    about: Use email for privacy requests or anything you do not want posted publicly.

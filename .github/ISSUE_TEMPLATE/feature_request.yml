@@ -1,0 +1,28 @@
+name: Feature Request / 功能建议
+description: Suggest a new feature or improvement for OpenTag / 为 OpenTag 提交功能或体验建议
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case / 使用场景或痛点
+      description: What task are you trying to accomplish? / 你希望解决什么问题或满足什么场景？
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution / 期望方案
+      description: How would you like OpenTag to handle this? / 你希望 OpenTag 如何实现或改进？
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context / 补充信息
+      description: Optional screenshots, examples, or alternatives considered. / 可选的截图、示例或替代方案。
+    validations:
+      required: false
